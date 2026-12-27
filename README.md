@@ -60,7 +60,7 @@ Only conduct security testing on systems you own or have explicit authorisation 
 
 ## 📜 Copyright & Licence
 
-Copyright © 2026 [Author Name]
+Copyright © 2026 Faizan Zoahib
 
 This publication is distributed under the **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)** licence.
 
